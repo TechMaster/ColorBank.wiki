@@ -1,0 +1,1 @@
+Hãy mô tả các vấn đề liên quan đến kỹ thuật kết nối REST service
